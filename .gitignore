@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+
+# Virtual Environment
+venv/
+
+# Environment Variables
+.env
+
+
+# IDEs
+.vscode/
+
+
+# Data & PDFs (uploaded/generated files)
+data.py/*.pdf
+*.pdf
+
+# Embeddings / Vector Store cache
+*.faiss
+*.pkl
+*.index
+chroma_db/
+vectorstore/
